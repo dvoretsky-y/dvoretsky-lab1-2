@@ -3,7 +3,7 @@ using namespace std;
 
 void fio()
 {
-    cout << "Создатель - Дворецкий Я.В. с гр. 2411-0101.1." << endl;
+    cout << "Создатель - Дворецкий Я.В. с группы 2411-0101.1." << endl;
 }
 
 void maximum()
