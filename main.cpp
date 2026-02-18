@@ -6,11 +6,11 @@ using namespace std;
 
 int main()
 {
-    // Устанавливаем кодировку UTF-8 для консоли
+    // Локализация.
     SetConsoleOutputCP(CP_UTF8);
     SetConsoleCP(CP_UTF8);
 
-
+    cout << "Здравствуйте!" << endl;
     cout << "Подробнее о программе..." << endl;
     cout << "Функция 1 - узнать ФИО автора." << endl;
     cout << "Функция 2 - максимальный эл. целочисленного массива." << endl;
