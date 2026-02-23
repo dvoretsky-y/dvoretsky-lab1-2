@@ -8,7 +8,7 @@ void fio()
 
 void maximum()
 {
-    int N{}; cout << "Введите кол-во эл. в массиве: "; cin >> N;
+    int N{}; cout << "Введите количество элементов в массиве: "; cin >> N;
     int * mass = new int[N]{};
     cout << "Принятие ввода..." << endl;
     for (int i{}; i < N; i += 1)
